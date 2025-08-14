@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color: #393E46;
+    --dark-bg: #222831;
+    --light-text: #DFD0B8;
+    --gray-text: #948979;
+    --main-font: 'Playfair Display', serif;
+    --secondary-font: 'Open Sans', sans-serif;
+}
+
+/* General Styles */
+body {
+    background-color: var(--dark-bg);
+    color: var(--light-text);
+    font-family: var(--secondary-font);
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--dark-bg);
+}
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.nav ul li {
+    margin: 0 15px;
+    position: relative;
+}
+.nav ul li a {
+    text-decoration: none;
+    color: var(--light-text);
+    font-family: var(--secondary-font);
+    transition: all 0.3s ease-out;
+}
+.nav ul li:hover{
+    border-bottom: 2px solid var(--light-text);
+}
+.logo {
+    font-family: var(--main-font);
+    color: var(--light-text);
+}
+
+/* Section One */
+.content-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 20px;
+}
+.header-content {
+    width: 50%;
+    padding: 20px;
+}
+.header-heading {
+    font-size: 4rem;
+    font-family: var(--main-font);
+    margin-bottom: 20px;
+}
+.header-sub-heading {
+    font-family: var(--secondary-font);
+    color: var(--gray-text);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.header-img-container {
+    width: 50%;
+    position: relative;
+    height: 50vh;
+}
+.header-img {
+    width: 200px;
+    height: 300px;
+    position: absolute;
+}
+.img-one {
+    left: 0;
+    z-index: 1;
+}
+.img-two {
+    left: 100px;
+    top: 50px;
+    z-index: 2;
+}
+.main-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--main-color);
+    color: var(--light-text);
+    text-decoration: none;
+    font-family: var(--secondary-font);
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.main-btn:hover {
+    background-color: var(--light-text);
+    border: 2px solid var(--main-color);
+    color: var(--main-color);
+}
+
+/* Experience Section */
+.experience {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    padding: 50px;
+}
+.experience-content {
+    width: 50%;
+    padding: 20px;
+}
+.experience-img {
+    width: 300px;
+    height: 350px;
+    background: url('images/experience.jpg');
+    background-size: cover;
+    margin-left: 50px;
+}
+.gray-heading {
+    color: var(--gray-text);
+    font-family: var(--main-font);
+    font-size: 2rem;
+}
+.experience-heading {
+    font-size: 3.5rem;
+    margin: 20px 0;
+}
+.experience-sub-heading {
+    color: var(--gray-text);
+    margin-bottom: 30px;
+}
+
+/* Social Media */
+.social-media {
+    text-align: center;
+    padding: 50px;
+}
+.sm-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.follow {
+    background-color: var(--main-color);
+    color: var(--light-text);
+    padding: 15px 30px;
+    margin-right: 20px;
+    font-family: var(--secondary-font);
+}
+.list-items {
+    margin: 0 15px;
+}
+.list-items a {
+    color: var(--light-text);
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 50px;
+}
+.hero-container {
+    display: flex;
+    width: 80%;
+}
+.hero-img-container {
+    width: 300px;
+    height: 400px;
+    background: url('images/barber.jpg');
+    background-size: cover;
+    margin-right: 50px;
+}
+.hero-content {
+    width: 50%;
+}
+.hero-sub-heading {
+    color: var(--gray-text);
+    margin: 20px 0;
+}
+
+/* Services */
+.services {
+    padding: 50px;
+    text-align: center;
+}
+.services-gray-heading {
+    font-family: var(--main-font);
+    color: var(--gray-text);
+    font-size: 1.5rem;
+}
+.services-heading {
+    font-size: 3rem;
+    margin: 20px 0;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    width: 300px;
+    height: 400px;
+    margin: 20px;
+    background-color: var(--dark-bg);
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+.card-img {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+.img-one {
+    background-image: url('images/hair-cutting.jpg');
+}
+.img-two {
+    background-image: url('images/beard-trimming.jpg');
+}
+.img-three {
+    background-image: url('images/shaving.jpg');
+}
+.content {
+    padding: 20px;
+    text-align: center;
+}
+.card-title {
+    font-family: var(--main-font);
+    margin-bottom: 15px;
+}
+.card-info {
+    color: var(--gray-text);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.card-btn {
+    display: inline-block;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 50px;
+    background-color: var(--main-color);
+    color: var(--light-text);
+}
+.footer-card {
+    width: 30%;
+}
+.footer-card-title {
+    text-align: center;
+    font-family: var(--main-font);
+    margin-bottom: 20px;
+}
+.footer-card-info {
+    text-align: center;
+    font-family: var(--secondary-font);
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content-container, .experience, .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .header-content, .experience-content, .hero-content {
+        width: 100%;
+    }
+    .header-img-container, .experience-img, .hero-img-container {
+        margin: 20px 0;
+    }
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
